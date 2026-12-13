@@ -1,0 +1,816 @@
+@type,@id,name,amenity,shop,leisure,tourism,healthcare,office,craft,@lat,@lon
+node,503789242,Pelabuhan Sri Bintan Pura,ferry_terminal,,,,,,,0.9304154,104.4397856
+node,2086720198,Vihara Avalokitesvara,place_of_worship,,,,,,,0.9480088,104.5120976
+node,2086858689,Kristus Raja,place_of_worship,,,,,,,0.9132072,104.4713959
+node,2086858748,SMA Santa Maria,school,,,,,,,0.9124617,104.4715515
+node,4295515593,Makan Om2,restaurant,,,,,,,0.9078181,104.4721085
+node,4295516792,Supermarket,,supermarket,,,,,,0.9103828,104.4642636
+node,4295516793,Spa,,chemist,,,,,,0.9197509,104.4532631
+node,4295522091,SPBU Batu Hitam,fuel,,,,,,,0.9106431,104.4460854
+node,4295522092,Srigading Semarang,restaurant,,,,,,,0.9167943,104.4472373
+node,4295522093,Lavender,,hairdresser,,,,,,0.9228369,104.4572844
+node,4295528589,D Barbershop,,hairdresser,,,,,,0.9094642,104.4436236
+node,4295528689,Bintan 21,,supermarket,,,,,,0.9160419,104.4522139
+node,4297740789,Toko jam 10,,electronics,,,,,,0.9164583,104.5031384
+node,4316200791,Kimia Farma,pharmacy,,,,pharmacy,,,0.9091807,104.4641203
+node,4377135694,,atm,,,,,,,0.9166685,104.5101797
+node,4377139791,,atm,,,,,,,0.9168166,104.5066057
+node,4377178591,,atm,,,,,,,0.9176188,104.5028752
+node,4377178790,Takadeli Cake Shop,cafe,,,,,,,0.9172438,104.5103944
+node,4377182590,,atm,,,,,,,0.9168209,104.5065503
+node,4377187390,Apotek Kimia Farma,pharmacy,,,,,,,0.9169264,104.5098158
+node,4377188889,,atm,,,,,,,0.9168884,104.5092520
+node,4377193390,,atm,,,,,,,0.9177797,104.5010940
+node,4377271592,Jaya Ponsel,,mobile_phone,,,,,,0.9165264,104.5088261
+node,4377272393,,atm,,,,,,,0.9199317,104.5119112
+node,4377340696,Pinang Sentosa,,supermarket,,,,,,0.9177282,104.5146941
+node,4377360590,Sumber Rezeki,,supermarket,,,,,,0.9201643,104.5116971
+node,4491771289,Sup Tulang Pak Jenggot,restaurant,,,,,,,0.9564314,104.5172900
+node,4504188689,Perumahan Mutiara Bintan,community_centre,,,,,,,0.9210687,104.5144604
+node,4505705095,,atm,,,,,,,0.9162633,104.5153833
+node,4508695389,RSUP Car Park,hospital,,,,hospital,,,0.9232100,104.5005629
+node,4706524105,Hotel Bintan Nirwana,,,,hotel,,,,0.9186132,104.4552402
+node,4706524106,Ramayana,,supermarket,,,,,,0.9074130,104.4531809
+node,4706527301,Restoran Seo Enam,restaurant,,,,,,,0.9148869,104.4383103
+node,4706548690,Rindu Car & Motorbike Rental,car_rental,,,,,,,0.9231591,104.4441283
+node,4706549492,Ayam Penyet Ria,restaurant,,,,,,,0.9156065,104.4795838
+node,4728587990,,,,,guest_house,,,,0.9042619,104.4489874
+node,5269081026,Pondok Vigen,restaurant,,,,,,,0.9265018,104.4467567
+node,5306687093,Masjid Nurul Azam,place_of_worship,,,,,,,0.9032404,104.5086852
+node,5602584251,Masjid Jami Attaqwa,place_of_worship,,,,,,,0.9306308,104.5151589
+node,5658295838,Kantor Lurah Batu IX,,,,,,government,,0.9194454,104.5129669
+node,5690788721,Rumah pribadi,,,,,,company,,0.9182349,104.4933340
+node,5690788722,RM. Selera,restaurant,,,,,,,0.9169160,104.4862072
+node,5690788723,K2 kopi tiam,restaurant,,,,,,,0.9175790,104.4697949
+node,5703875521,Food point puja sera,restaurant,,,,,,,0.9172379,104.5064495
+node,5707143224,Pondok mangga,cafe,,,,,,,0.9068528,104.4681057
+node,6600917049,SMA Negeri 6 Tanjung Pinang,school,,,,,,,0.9584963,104.4433790
+node,6600945494,SMA Negeri 2 Tanjung Pinang,school,,,,,,,0.9062753,104.4603574
+node,6600988738,SMA Negeri 4 Tanjung Pinang,school,,,,,,,0.9019373,104.4634661
+node,6713963185,Pelni Office,,ticket,,,,,,0.9097275,104.4731513
+node,6880536785,Pelni Cabang Tanjung Pinang,,ticket,,,,,,0.9101323,104.4731755
+node,7914964702,,ferry_terminal,,,,,,,0.9284924,104.4265487
+node,8834814335,SMK Negeri 4 Tanjungpinang,school,,,,,,,0.9089478,104.5440432
+node,8834814338,Masjid Darul Hikmah,place_of_worship,,,,,,,0.9099690,104.5428298
+node,8949312386,Dinas Pariwisata,,,,,,government,,0.8755648,104.4446498
+node,8949312387,Dinas Perindustrian dan Perdagangan,,,,,,government,,0.8752415,104.4449139
+node,8949312388,Dinas Usaha Kecil Menengah,,,,,,government,,0.8755014,104.4449678
+node,8949312389,Badan Penanaman Modal dan Promosi Daerah,,,,,,government,,0.8753017,104.4446023
+node,8949312390,Dinas Komunikasi dan Informatika,,,,,,government,,0.8757038,104.4439767
+node,8949312391,Badan Kesbangpol,,,,,,government,,0.8754029,104.4439745
+node,8949312392,Badan Ketahanan Pangan,,,,,,government,,0.8755504,104.4439609
+node,8949312393,Dinas Kelautan dan Perikanan,,,,,,government,,0.8753668,104.4442453
+node,8949312395,Badan Perencanaan Pembangunan Daerah,,,,,,government,,0.8775792,104.4450280
+node,8949312396,Badan Kepegawaian Daerah,,,,,,government,,0.8772179,104.4449826
+node,8949312397,Badan Pengelola Keuangan dan Kekayaan Daerah,,,,,,government,,0.8771757,104.4453090
+node,8949312398,Badan Lingkungan Hidup,,,,,,government,,0.8773088,104.4446403
+node,8949312399,Dinas Pekerjaan Umum,,,,,,government,,0.8771292,104.4442674
+node,8949312400,Dinas Pertambangan dan Energi,,,,,,government,,0.8770764,104.4446149
+node,8949312401,Dinas Kesehatan,,,,,,government,,0.8773943,104.4442843
+node,9763960710,SPBU Batu 7,fuel,,,,,,,0.9162404,104.4815397
+node,9764442232,Al-Baik Supermaret,,supermarket,,,,,,0.9116638,104.4932947
+node,9764442233,Tanjungpinang City Centre,,mall,,,,,,0.8938872,104.4789975
+node,9764491970,Morning Bakery,,bakery,,,,,,0.8963941,104.4792048
+node,9764491971,Bakso Idola,restaurant,,,,,,,0.9117749,104.4935581
+node,9764491973,Kimia Farma,pharmacy,,,,pharmacy,,,0.9108693,104.4933296
+node,9764510547,Pelangi Hotel,,,,hotel,,,,0.9150472,104.4807531
+node,9765678098,SPBU Batu 8 Bawah,fuel,,,,,,,0.9244987,104.5040761
+node,9766631990,Bakso Sedap Malam,restaurant,,,,,,,0.9099345,104.4954940
+node,9766631991,Kedai Kopi *^,cafe,,,,,,,0.9110461,104.4937792
+node,9766631992,Kedai Kopi Batman,cafe,,,,,,,0.9095871,104.4922359
+node,9768905646,Rumah Makan Siang Malam,restaurant,,,,,,,0.9191629,104.5112163
+node,9769054579,Soto Lamongan Bu Imma,restaurant,,,,,,,0.9071015,104.4721132
+node,9769054580,Makan Doeloe Tanjungpinang,restaurant,,,,,,,0.9062483,104.4730303
+node,9769054581,Space Pool Billiard & Cafe,cafe,,,,,,,0.9064640,104.4733569
+node,9769054582,Depot Ayam Penyet 02,restaurant,,,,,,,0.9059156,104.4734740
+node,9769054583,Aseng Sandwich,restaurant,,,,,,,0.9056815,104.4740455
+node,9769054584,Kedai Mc'Zila and Car Wash,car_wash,,,,,,,0.9058371,104.4743028
+node,9769054585,Istana Kopi,cafe,,,,,,,0.9058663,104.4744353
+node,9769054586,Day Coffee,cafe,,,,,,,0.9061467,104.4747758
+node,9769054590,Irma Car Wash,car_wash,,,,,,,0.9059784,104.4751263
+node,9769054597,Bakso Arema Mas Bro,restaurant,,,,,,,0.8979529,104.4793927
+node,9769054598,Ayam Gobyos,restaurant,,,,,,,0.8970704,104.4796869
+node,9769054599,WM Barokah,restaurant,,,,,,,0.8968346,104.4798456
+node,9769096611,Ayam Geprek MFC,restaurant,,,,,,,0.8964958,104.4804678
+node,9769096616,Kedai Kopi 899,cafe,,,,,,,0.9098722,104.4927909
+node,9769166317,Martabak Mesir,restaurant,,,,,,,0.9100120,104.4928475
+node,9769166318,Samanko Coffee Roasters,cafe,,,,,,,0.9103770,104.4930372
+node,9769166319,Apotek Calista Plus,pharmacy,,,,pharmacy,,,0.9107136,104.4932035
+node,9769166320,VNION Grill & Steamboat Restaurant,restaurant,,,,,,,0.9110341,104.4929380
+node,9769166321,ATM BNI,atm,,,,,,,0.9116909,104.4934633
+node,9769166322,ATM Mandiri,atm,,,,,,,0.9117234,104.4934216
+node,9769166323,Pecel Lele Azha,restaurant,,,,,,,0.9118844,104.4936832
+node,9769166324,Kedai kopi Panger,cafe,,,,,,,0.9121472,104.4938321
+node,9769166325,Soto Kwali Tanjungpinang,restaurant,,,,,,,0.9126031,104.4941097
+node,9769282713,Ding Tea,cafe,,,,,,,0.9168541,104.4983647
+node,9769282714,La Cuisine,cafe,,,,,,,0.9168313,104.4983231
+node,9769282715,TB Bar & Cafe,cafe,,,,,,,0.9176251,104.4992605
+node,9769282716,KAN BAKAR SELERA 88,restaurant,,,,,,,0.9176305,104.4997849
+node,9769291321,Pinang Paleo,,bakery,,,,,,0.9173222,104.5009363
+node,9769291322,Kedai Kopi Pak Man,cafe,,,,,,,0.9175680,104.5034355
+node,9769291323,DAY HEADQUARTERS,cafe,,,,,,,0.9282444,104.4389938
+node,9769291324,Rumah Makan Sederhana,restaurant,,,,,,,0.9277082,104.4388246
+node,9769291325,D'Corner Cafe,cafe,,,,,,,0.9258591,104.4380026
+node,9769291326,The Manabu,cafe,,,,,,,0.9259432,104.4383015
+node,9769291327,Melayu Square,food_court,,,,,,,0.9252377,104.4385194
+node,9769291328,Api Biru Bar & Seafood Restaurant,restaurant,,,,,,,0.9249877,104.4388182
+node,9769291329,Vintage Cafe Tanjungpinang,cafe,,,,,,,0.9243963,104.4391577
+node,9769291330,Dejavu Cafe,cafe,,,,,,,0.9244802,104.4393342
+node,9769291331,KFC,fast_food,,,,,,,0.9286552,104.4432622
+node,9769291332,Pizza Hut,restaurant,,,,,,,0.9276854,104.4444655
+node,9769291333,TAKAdeli Cake Boutique,,bakery,,,,,,0.9280094,104.4446684
+node,9769405177,KPK,cafe,,,,,,,0.8965828,104.4808037
+node,9769405178,selendang cafe,cafe,,,,,,,0.8985118,104.4841183
+node,9769405179,Rez Coffe,cafe,,,,,,,0.8975659,104.4794920
+node,9769405180,kedai kopi samguyu,cafe,,,,,,,0.8976459,104.4834364
+node,9769405181,prata baba salan,fast_food,,,,,,,0.8975225,104.4832532
+node,9769405182,Kedai Kopi Kijang,cafe,,,,,,,0.8977740,104.4794649
+node,9769405184,Fresh Farma,pharmacy,,,,pharmacy,,,0.8969176,104.4807576
+node,9769405185,kedai kopi doremi,cafe,,,,,,,0.8990188,104.4843796
+node,9769405186,xvz,cafe,,,,,,,0.8993465,104.4845689
+node,9769405187,cahaya pratama,pharmacy,,,,pharmacy,,,0.8985685,104.4841484
+node,9769405188,Warkop Pak Raden,cafe,,,,,,,0.8977008,104.4794803
+node,9769405189,Seneng Ati,restaurant,,,,,,,0.8972420,104.4820550
+node,9769405190,Teras diPR,cafe,,,,,,,0.8973940,104.4830724
+node,9769405191,Kedai Kopi Batman,cafe,,,,,,,0.8969337,104.4809047
+node,9774026588,Bank BRI,bank,,,,,,,0.9290927,104.4433082
+node,9774026589,SD N 008 Bukit Bestari,school,,,,,,,0.8637865,104.4821652
+node,9774026590,SMA N 4 Tanjung Pinang,school,,,,,,,0.9010245,104.4629901
+node,9774026591,"Islamic School PAUD, TK, TPQ",school,,,,,,,0.9337381,104.5135466
+node,9774026592,Bank BTN,bank,,,,,,,0.9105062,104.4643474
+node,9774026593,TK PAUD Family Gathering,school,,,,,,,0.9214094,104.5196237
+node,9774026594,SD Negeri 003 Tanjungpinang Barat,school,,,,,,,0.9191826,104.4417393
+node,9774026595,SMA Negeri 5 Tanjungpinang,school,,,,,,,0.9191473,104.4402841
+node,9774026596,Mall Pelayanan Publik Kota Tanjungpinang,,,,,,yes,,0.9232820,104.4389946
+node,9774026597,TK Tunas Harapan,school,,,,,,,0.9108491,104.4441260
+node,9774026598,SD Negeri 009 Pulau Penyengat,school,,,,,,,0.9255012,104.4191346
+node,9774026600,Puskesmas Pembantu Penyengat,clinic,,,,clinic,,,0.9281749,104.4212838
+node,9774026601,SD Negeri 015,school,,,,,,,0.9209074,104.5096443
+node,9774026602,"TK,SD SMP Katolik",school,,,,,,,0.9269262,104.4434895
+node,9774026604,SMK N 3 Tanjungpinang,school,,,,,,,0.9264689,104.4736021
+node,9774026605,SDN 001 Tanjungpinang Barat,school,,,,,,,0.9203635,104.4404573
+node,9774026606,SMK Swasta Raja Ali Haji,school,,,,,,,0.8938078,104.4807285
+node,9774026607,RUMKITAL dr Midiyato s,hospital,,,,,,,0.9259620,104.4413225
+node,9774026608,SDN 003 Pinang Kencana Tanjungpinang Timur,school,,,,,,,0.9469332,104.5162401
+node,9774026609,SMP negeri 3 Tanjungpinang,school,,,,,,,0.9198332,104.4466902
+node,9774026610,SD dan SMP,school,,,,,,,0.9119482,104.4578750
+node,9774026611,SDN 013 TPI Barat,school,,,,,,,0.9111028,104.4452155
+node,9774026612,TK Ar Rahman,school,,,,,,,0.9261872,104.4188232
+node,9774026615,TK Islam Adh-Dhuhaa,school,,,,,,,0.9098554,104.5321030
+node,9774026616,SD Negeri 004,school,,,,,,,0.9262441,104.4514866
+node,9774089817,Sekolah Tinggi LP3I,university,,,,,,,0.9096192,104.4728283
+node,9774089818,MTS Negeri Tanjungpinang,school,,,,,,,0.9095102,104.4630366
+node,9774089819,TK Kemala Bhayangkara 8,school,,,,,,,0.9250652,104.4430092
+node,9774089820,SD Negeri 007 Pulau Penyengat,school,,,,,,,0.9256794,104.4222512
+node,9774089821,SMA Negeri 1 Tanjungpinang,school,,,,,,,0.9195296,104.4478786
+node,9774089822,Pelabuhan Ferry Tanjung Duku Dompak,ferry_terminal,,,,,,,0.8852408,104.4498946
+node,9774089823,TK Pertiwi,school,,,,,,,0.9184017,104.4404648
+node,9774089824,SD negeri 008 Tanjungpinang Barat,school,,,,,,,0.9131204,104.4428143
+node,9774089825,SMK Negeri 4,school,,,,,,,0.9088725,104.5440124
+node,9774089826,Puskesmas Kampung Bugis,clinic,,,,clinic,,,0.9523430,104.4463426
+node,9774089827,SD Negeri 010 Senggarang,school,,,,,,,0.9442860,104.4387832
+node,9774089828,SMP Negeri 7 Tanjung Pinang Timur,school,,,,,,,0.9164851,104.5143086
+node,9774089829,Puskesmas Pembantu Air Raja,clinic,,,,,,,0.9539005,104.5182925
+node,9774089830,SMP Negeri 10 Tanjung Pinang,school,,,,,,,0.9251159,104.4634388
+node,9774089832,SD dan SMP Bintan,school,,,,,,,0.9282117,104.4433880
+node,9774089833,Sekolah Gereja Pantekosta Bagian Barat,school,,,,,,,0.9286784,104.4437661
+node,9774089834,SMP Negeri 1 Tanjungpinang,school,,,,,,,0.9207841,104.4453928
+node,9774089835,SD N 008,school,,,,,,,0.9133703,104.4424111
+node,9774089836,Bank BNI,bank,,,,,,,0.9273507,104.4450796
+node,9774089837,SD Negeri 002 Tanjungpinang Barat,school,,,,,,,0.9256335,104.4437304
+node,9774089838,STIKES Hang Tuah,university,,,,,,,0.9249685,104.5014481
+node,9774089839,Bank Riau Kepri,bank,,,,,,,0.9301030,104.4427433
+node,9774089840,Bank Riau,bank,,,,,,,0.9104667,104.4643790
+node,9774089841,TK Hang Tuah,school,,,,,,,0.9171330,104.4437384
+node,9774089842,SD Negeri 003,school,,,,,,,0.9281939,104.4440025
+node,9774089843,SMA Negeri 3 Tanjungpinang,school,,,,,,,0.9204153,104.4466247
+node,9774089844,Makam Embung Fatimah,grave_yard,,,,,,,0.9261588,104.4216418
+node,9774089845,TK Sinar Bahagia,school,,,,,,,0.9341972,104.5181760
+node,9774089846,SD Negeri 006 Bukit Bestari,school,,,,,,,0.8998164,104.4690977
+node,9774089847,SMK N 1 Tanjung Pinang,school,,,,,,,0.9057521,104.4588587
+node,9774089848,Puskesmas Pembantu Dompal,clinic,,,,clinic,,,0.8661853,104.4818130
+node,9774089851,SMK N 3 Kampung Bulang,school,,,,,,,0.9247202,104.4722437
+node,9774089852,SDIT (Sekolah Dasar Yayasan Bina Isani As Sakinah),school,,,,,,,0.9198882,104.5034349
+node,9774089854,SD 011 Ganet Perum Bintan Permai,school,,,,,,,0.9272309,104.5239740
+node,9774089855,SDN 012 Tanjungpinang Barat,school,,,,,,,0.9026281,104.4503729
+node,9774089856,SMP Negeri 005,school,,,,,,,0.9172923,104.4528325
+node,9774089857,SD 014 Bukit Bestari,school,,,,,,,0.9025339,104.4648735
+node,9774089858,Apotek Cahaya Rajau,pharmacy,,,,pharmacy,,,0.9199142,104.5071878
+node,9774089859,SDN 013,school,,,,,,,0.9341010,104.5172336
+node,9774089860,Stisipol Rajahaji,university,,,,,,,0.8959018,104.4807896
+node,9774089861,SD Kristen Sion 17,school,,,,,,,0.9270621,104.4457889
+node,9774089862,Kimia Farma,pharmacy,,,,pharmacy,,,0.9313936,104.5207979
+node,9774089863,TK Islam,school,,,,,,,0.9105289,104.4650202
+node,9774089864,SD N Tanjung Unggat,school,,,,,,,0.9259840,104.4644253
+node,9774089865,SMA Negeri 002,school,,,,,,,0.9061018,104.4602869
+node,9774089866,Bank Bukopin,bank,,,,,,,0.9282091,104.4446122
+node,9774089867,Makam R Haji Fisabilillah (Pahlawan Nasional),grave_yard,,,,,,,0.9261212,104.4225496
+node,9774089868,TK Pembina Perum Griya Senggarang Permai,school,,,,,,,0.9499186,104.5137450
+node,9774089869,SD negeri 006 Tanjungpinang Barat,school,,,,,,,0.9134882,104.4425956
+node,9774089870,SMA Negeri 004 Tanjungpinang,school,,,,,,,0.9017574,104.4634063
+node,9774089871,Puskesmas Batu Sembilan,clinic,,,,,,,0.9201731,104.5120060
+node,9774089872,TK Permata Bunda,school,,,,,,,0.9344492,104.5240148
+node,9774089873,SD Negeri 010 Bukit Cermin (Kec. TPI Barat),school,,,,,,,0.9208979,104.4516368
+node,9774089874,SMK N 1,school,,,,,,,0.9057251,104.4594641
+node,9774089875,Puskesmas Dokabu,clinic,,,,clinic,,,0.9123621,104.4631458
+node,9774089876,SD Negeri 10 Tanjungpinang Timur,school,,,,,,,0.9041695,104.5277714
+node,9774089877,TK/PAUD dan SD Maranatha,school,,,,,,,0.9320348,104.5108294
+node,9774089878,Puskesmas Pembantu Senggarang,clinic,,,,,,,0.9464977,104.4397430
+node,9774089879,SD Negeri Bukit Bestari,school,,,,,,,0.9011960,104.4952092
+node,9774089880,SMP Negeri 006,school,,,,,,,0.8996253,104.4654421
+node,9774089881,SD 002 Kec TPI Timur,school,,,,,,,0.9152820,104.5204694
+node,9774089882,SDN 009 Bukit Cermin,school,,,,,,,0.9190247,104.4523476
+node,9774089883,SMP Negeri 8 Tanjungpinang Barat,school,,,,,,,0.9140955,104.4421017
+node,9774089884,SD N 005,school,,,,,,,0.9191684,104.4414453
+node,9774089885,SD Negeri 002,school,,,,,,,0.9114374,104.4597787
+node,9774089886,SMP Negeri 9 Pulau Pneyengat,school,,,,,,,0.9266783,104.4231900
+node,9774089887,Makam Daeng Marewah,grave_yard,,,,,,,0.9368961,104.4944397
+node,9774089888,Bank Mandiri,bank,,,,,,,0.9299299,104.4429408
+node,9774089889,TK Green,school,,,,,,,0.9055964,104.5203327
+node,9774089890,SD Negeri 004 Senggarang,school,,,,,,,0.9447661,104.4385480
+node,9774089891,SMA N 2 Tanjung Pinang,school,,,,,,,0.9060008,104.4606945
+node,9774089892,Makam Daeng Marewah Kelana Jaya Putra,grave_yard,,,,,,,0.9372769,104.4941265
+node,9774089893,TK Mawar,school,,,,,,,0.9285673,104.4451597
+node,9774089894,SD Negeri 005 Bukit Cermin (Kec. TPI Barat),school,,,,,,,0.9188316,104.4519696
+node,9774089895,SMK dan SMP Indra Sakti,school,,,,,,,0.9080692,104.4520110
+node,9774089896,Pemadam Kebakaran,fire_station,,,,,,,0.9115225,104.4550405
+node,9774089897,TK/SD/SMP 14 (Kp. Madong),school,,,,,,,0.9748423,104.4707230
+node,9774089898,SD Negeri 008 Tg. Sebauk,school,,,,,,,0.9699401,104.4215812
+node,9774089899,SMK Pariwisata ENGKU Kelana,school,,,,,,,0.9080297,104.4428234
+node,9774089900,SD Negeri 011 Tanjungpinang Barat,school,,,,,,,0.9167605,104.4470203
+node,9774089901,SMP N 1 Tanjung Pinang,school,,,,,,,0.9061646,104.4611588
+node,9774089902,SD 004 Bukit Bestari,school,,,,,,,0.9078264,104.4666414
+node,9774089903,SDN 010 Tanjung Siambang,school,,,,,,,0.8717059,104.4279097
+node,9774089904,SMP Negeri 004,school,,,,,,,0.9066796,104.4610219
+node,9774089905,SD dan SMP Hang Tuah,school,,,,,,,0.9180687,104.4461076
+node,9774089906,Akademi Kebidanan Anugrah Bintan,university,,,,,,,0.9118957,104.5318781
+node,9774089907,Sekolah Tinggi Ilmu Agama Islam,university,,,,,,,0.9110578,104.4625617
+node,9774089908,SMP Negeri 12 Air Raja,school,,,,,,,0.9319823,104.5071775
+node,9774089909,SD dan SMP Pelnus,school,,,,,,,0.9072937,104.4623045
+node,9774571272,Kedai Kopi Jalan Bintan (KKJB),cafe,,,,,,,0.9286565,104.4420859
+node,9774571273,D'pohon Coffee & Donuts,cafe,,,,,,,0.9104355,104.4457732
+node,9774571274,Kedai Kopi Arjuna,cafe,,,,,,,0.9082131,104.4620254
+node,9774571275,MERAH PUTIH Kedai Kopi Melawan Lupa,cafe,,,,,,,0.9205149,104.4423467
+node,9774571276,CAFFE-IN,cafe,,,,,,,0.9081245,104.4553960
+node,9774571277,Balconies Cafe,cafe,,,,,,,0.9221789,104.4442508
+node,9774571279,‘Ndy Caffe,cafe,,,,,,,0.9441071,104.4458000
+node,9774571280,Kedai Kopi Hello Sayang..,cafe,,,,,,,0.9062843,104.4751529
+node,9774571281,Kedai Kopi Bucer,cafe,,,,,,,0.9216902,104.4449970
+node,9774571282,Kedai Kopi BATMAN,cafe,,,,,,,0.9050926,104.4643723
+node,9774571283,Warkop legend mak coy,cafe,,,,,,,0.9084795,104.4591079
+node,9774571284,Akademi kopi,cafe,,,,,,,0.9064525,104.4729587
+node,9774571285,Kedai 1412,cafe,,,,,,,0.9220091,104.4397786
+node,9774571286,Warkop Pantai Bali,cafe,,,,,,,0.9005535,104.4579020
+node,9774571288,Kedai Kopi Warrior,cafe,,,,,,,0.9074970,104.4602992
+node,9774571289,CAFFE QC,cafe,,,,,,,0.9020342,104.4950629
+node,9774571290,Warkop Modal Nekad,cafe,,,,,,,0.9482270,104.4481183
+node,9774571291,Kedai Kopi Mutiara Villa,cafe,,,,,,,0.9062720,104.4752143
+node,9774571292,Awang Coffee House,cafe,,,,,,,0.9274355,104.4465605
+node,9774571293,Warkop Alamaak,cafe,,,,,,,0.9247413,104.4632921
+node,9774571294,Kedai Kopi Batman #4 Batu 5 Bawah,cafe,,,,,,,0.9157351,104.4659935
+node,9774571295,JONKEI'S HOUSE,cafe,,,,,,,0.9219588,104.4442585
+node,9774571296,Warkop Bacan,cafe,,,,,,,0.9164954,104.4701016
+node,9774571297,Mozza Cafe,cafe,,,,,,,0.9146957,104.4522469
+node,9774571298,Kedai kopi One 4 Coffee,cafe,,,,,,,0.9135874,104.4474629
+node,9774571299,Kedai Kopi BISS,cafe,,,,,,,0.9096097,104.4643642
+node,9774571301,MERAH PUTIH Kedai Kopi Melawan Lupa,cafe,,,,,,,0.9204764,104.4423486
+node,9774571302,Warkop Singgahlah,cafe,,,,,,,0.9156783,104.4395225
+node,9774571303,Waroeng Kopi W&W,cafe,,,,,,,0.9082606,104.4658318
+node,9774571304,Vintage Cafe Tanjung Pinang,cafe,,,,,,,0.9244020,104.4391541
+node,9774571305,Warkop Berdikari 99,cafe,,,,,,,0.9155317,104.4394244
+node,9774571306,Kedai Kopi MIRNASYARI,cafe,,,,,,,0.9502083,104.4529733
+node,9774571307,HRS Cafe & Bakery,cafe,,,,,,,0.9219462,104.4435299
+node,9774571308,warkop PLAYBOY,cafe,,,,,,,0.9016717,104.4639151
+node,9774571309,Kedai Kopi Ria,cafe,,,,,,,0.9298189,104.4414128
+node,9774571310,Kedai Kopi AJON,cafe,,,,,,,0.9159371,104.4470412
+node,9774571311,"Kedai kopi BELETE, pencucian mobil & motor",cafe,,,,,,,0.9116868,104.4616464
+node,9774571312,MINOMLOK COFFE MEET & EATERY,cafe,,,,,,,0.9149261,104.4775363
+node,9774571313,Dejavu Cafe,cafe,,,,,,,0.9245191,104.4392964
+node,9774571314,Kedai Kopi Suka Ramai,cafe,,,,,,,0.9301631,104.4414759
+node,9774571315,Imaduddin Caffe,cafe,,,,,,,0.8967848,104.4803781
+node,9774571316,D'Corner Cafe,cafe,,,,,,,0.9258181,104.4379686
+node,9774580817,Warkop Joint Kopi,cafe,,,,,,,0.9097462,104.4595581
+node,9774580818,Kedai Kopi Siang Malam,cafe,,,,,,,0.9172492,104.4408521
+node,9774580819,Kedai Kopi Damai Baru,cafe,,,,,,,0.9307717,104.4421318
+node,9774580820,Warkop Askembo,cafe,,,,,,,0.9087939,104.4694446
+node,9774602879,Adzkiya Pizza,restaurant,,,,,,,0.9046750,104.5091894
+node,9774602880,Nasi Goreng Petai Ciangmai Sukabernang,restaurant,,,,,,,0.9144475,104.4520736
+node,9774602881,Papa Pizza,restaurant,,,,,,,0.9020446,104.4605569
+node,9774602882,Warung Soto Ceker Batu 6,restaurant,,,,,,,0.9189112,104.4788210
+node,9774602883,Pak Raden Mie Lendir Bubur Ayam,restaurant,,,,,,,0.9108160,104.4932415
+node,9774602884,Food Court,restaurant,,,,,,,0.9162336,104.4938787
+node,9774602886,Mie Pangsit Gerobak Merah,restaurant,,,,,,,0.9152408,104.5154039
+node,9774602887,"Pujasera ""Barokah"" Dendang Ria",restaurant,,,,,,,0.9121277,104.4550060
+node,9774602888,Rumah Makan Salero Basamo,restaurant,,,,,,,0.9075017,104.4907538
+node,9774602889,Mie Ayam Hijrah,restaurant,,,,,,,0.9181598,104.5041569
+node,9774602890,PUJA SERA PINANGRASA,restaurant,,,,,,,0.9142603,104.4526710
+node,9774602892,WOW!Burgers,restaurant,,,,,,,0.9170971,104.5108716
+node,9774602893,Andika burger,restaurant,,,,,,,0.9037786,104.4607402
+node,9774602894,"Warung Makan ""Pecel Lele"" Mas Dika Lamongan",restaurant,,,,,,,0.9295299,104.5186268
+node,9774602895,Sate Ayam Parman,restaurant,,,,,,,0.9226136,104.4440836
+node,9774602896,PECEL LELE PRING GADING,restaurant,,,,,,,0.9170711,104.4980615
+node,9774602897,Sate Padang opet azam,restaurant,,,,,,,0.9168804,104.4519885
+node,9774602898,Pecel Lele Dava Devi Pecel Ketoprak.,restaurant,,,,,,,0.9284121,104.5178914
+node,9774602899,Ayam Pekek,restaurant,,,,,,,0.9101875,104.4718462
+node,9774602900,Nasgor Kambing Lekman,restaurant,,,,,,,0.9069347,104.4728544
+node,9774602901,Nasi Goreng Anak Rantau,restaurant,,,,,,,0.9116246,104.5119565
+node,9774602904,Nasi Dendeng & Soto Padang Asli Si Sutan,restaurant,,,,,,,0.9222577,104.5021693
+node,9774602905,Warung Mie Rebus Medan & Bandrek Faris,restaurant,,,,,,,0.9179807,104.5141392
+node,9774602906,Pempek Pibu,restaurant,,,,,,,0.8958195,104.4786697
+node,9774602908,Mie Ayam Bakso Al Uswah,restaurant,,,,,,,0.9184790,104.5111125
+node,9774602909,Akau Potong Lembu Foodcourt,restaurant,,,,,,,0.9275911,104.4490655
+node,9774602910,Rumah Makan Padang Bingkuang (Available on GiMi),restaurant,,,,,,,0.9306282,104.5201526
+node,9774602911,Mie Pangsit Ali Medan,restaurant,,,,,,,0.9050851,104.4643645
+node,9774602912,Nasi ayam kampung,restaurant,,,,,,,0.9303696,104.4445860
+node,9774602913,Bakso Gadjah Mungkur,restaurant,,,,,,,0.9259718,104.4646700
+node,9774602914,Mie Ayam Bakso Dua Putra,restaurant,,,,,,,0.9122901,104.5181030
+node,9774602916,OTT Burger,restaurant,,,,,,,0.9221024,104.4560603
+node,9774638618,Sate Padang Harapan Baru,restaurant,,,,,,,0.9195478,104.4455266
+node,9774638619,Pecel Lele.. Sari Laut Bu Rafi,restaurant,,,,,,,0.9060878,104.5106987
+node,9774638620,"Sate Padang ""Harapan Baru""",restaurant,,,,,,,0.9149147,104.4527666
+node,9774638621,Pecel lele Budi mulia,restaurant,,,,,,,0.9057718,104.4585636
+node,9774638622,Soto Kwali,restaurant,,,,,,,0.9084312,104.4674327
+node,9774638623,Nasi Goreng Simpang Kuantan,restaurant,,,,,,,0.9063091,104.4756177
+node,9774638624,Kedai Nasgor Legend,restaurant,,,,,,,0.9187386,104.5215692
+node,9774638625,La Pizza Burger,restaurant,,,,,,,0.9172843,104.5053299
+node,9774638626,Warung Nasi Buk De,restaurant,,,,,,,0.9019497,104.4695463
+node,9774638627,rumah Rika (Pizza cek Tah),restaurant,,,,,,,0.9136722,104.4398170
+node,9774638628,Rumah Makan Padang Ganet serba 10ribu,restaurant,,,,,,,0.9300494,104.5191101
+node,9774638629,Soto Kwali Tanjungpinang,restaurant,,,,,,,0.9126238,104.4941037
+node,9774638630,Pempek H.hasyim,restaurant,,,,,,,0.9043583,104.4642203
+node,9774638631,Hot pangsit kangkrispi,restaurant,,,,,,,0.9224560,104.5085249
+node,9774638632,Pempek super,restaurant,,,,,,,0.9216582,104.4848368
+node,9774638633,Rumah Makan Minang,restaurant,,,,,,,0.9213104,104.4547629
+node,9774638634,"Tamie, dan Mie Ayam Pangsit Tanjungpinang",restaurant,,,,,,,0.9314432,104.4417270
+node,9774638636,Bakso Ceker Pak Mul,restaurant,,,,,,,0.9248206,104.4418387
+node,9774638637,Mie ayam bangka Agus boen,restaurant,,,,,,,0.9164369,104.5086082
+node,9774638638,Mie Lendir,restaurant,,,,,,,0.9146075,104.4533702
+node,9774638639,Warung Mie dan Nasi Goreng Pak De,restaurant,,,,,,,0.9319095,104.5216860
+node,9774638640,Sate Pak Petruk,restaurant,,,,,,,0.9196330,104.4452464
+node,9774638641,pecel lele king food,restaurant,,,,,,,0.9143506,104.4760708
+node,9774638642,Sate Madura Cak Mad,restaurant,,,,,,,0.9115863,104.4553948
+node,9774638643,Rumah Makan Sederhana,restaurant,,,,,,,0.9276880,104.4388182
+node,9774638644,Soto Betawi Ayu cabang Batu 8 Atas,restaurant,,,,,,,0.9069927,104.4538463
+node,9774638645,soto Medan Jln Tambak,restaurant,,,,,,,0.9275703,104.4458395
+node,9774638646,Nasi Goreng Mas Pri,restaurant,,,,,,,0.9297835,104.5188407
+node,9774638647,Nasi Goreng Mbak Bendot,restaurant,,,,,,,0.9061173,104.4746752
+node,9774638648,Warung Nasi Padang Masakan Kampuang,restaurant,,,,,,,0.9130182,104.5240925
+node,9774638649,Puja Kesuma Nasi Uduk,restaurant,,,,,,,0.9234031,104.4992212
+node,9774638650,Warung Barokah,restaurant,,,,,,,0.9485913,104.4476939
+node,9774638651,Soto Ayam Suroboyo,restaurant,,,,,,,0.9163118,104.4823617
+node,9774638652,Pempek 78 Maretha,restaurant,,,,,,,0.9071142,104.4595714
+node,9774638654,Pempek Batu 10,restaurant,,,,,,,0.9165007,104.5076526
+node,9774638655,Rumah Makan Tanjung Jaya,restaurant,,,,,,,0.9193942,104.4453348
+node,9774638656,Mie ayam pangsit rebus (Rp8rb-Rp10rb),restaurant,,,,,,,0.9007618,104.4630658
+node,9774638657,BINTAN FANTASY & FOODCOURT,restaurant,,,,,,,0.9160594,104.5036438
+node,9774638658,Bakso Bromo Sulaiman Abdullah,restaurant,,,,,,,0.9167918,104.4444790
+node,9774638659,Mie ayam bangka pemuda,restaurant,,,,,,,0.9014396,104.4638769
+node,9774638660,Mie Lendir Pakdhe Komar,restaurant,,,,,,,0.9108556,104.4460199
+node,9774638661,Aneka rasa nasi goreng,restaurant,,,,,,,0.9325151,104.5228019
+node,9774638662,Burger Sahrul,restaurant,,,,,,,0.9164647,104.5068886
+node,9774638663,Wr Pecel Lele Basuki Rahmat,restaurant,,,,,,,0.9070745,104.4631247
+node,9774638664,Pempek NOVI,restaurant,,,,,,,0.8936639,104.4935376
+node,9774638665,Rumah Makan Padang Taruko,restaurant,,,,,,,0.9072603,104.4544619
+node,9774638666,RM Soto Kwali,restaurant,,,,,,,0.9229455,104.4397934
+node,9774638667,Nasi Ayam Aki 3833,restaurant,,,,,,,0.9256564,104.4481619
+node,9774638668,Ayam geprek uncle gery,restaurant,,,,,,,0.9106052,104.4794808
+node,9774638669,Nasi Kebuli PEMUDA (Nasi Kaya Rempah & Kaya Rasa),restaurant,,,,,,,0.9067845,104.4646486
+node,9774638670,Abati Pizza,restaurant,,,,,,,0.9245955,104.4389076
+node,9774638671,Warung makan aisy,restaurant,,,,,,,0.9105716,104.4433187
+node,9774638672,Soto Ceker SABAR MENANTI Cab. Rawasari,restaurant,,,,,,,0.9177975,104.5068198
+node,9774638673,Soto Ceker Sabar Menanti,restaurant,,,,,,,0.9176765,104.4714009
+node,9774638674,Pempek Viorine,restaurant,,,,,,,0.9148130,104.4643136
+node,9774638675,GiMi - RM Mie Lendir Pak Man,restaurant,,,,,,,0.9307891,104.5200101
+node,9774638676,Pempek 78,restaurant,,,,,,,0.9225654,104.5061331
+node,9774638677,Rumah Makan Padang Sepakat,restaurant,,,,,,,0.9155245,104.5188974
+node,9774638678,Aneka Ria,restaurant,,,,,,,0.9296952,104.4415167
+node,9774638679,Indah Rasa Foodcourt 美味,restaurant,,,,,,,0.9192364,104.4954928
+node,9774638680,Rumah makan Queen Minang,restaurant,,,,,,,0.9213103,104.4547650
+node,9774638682,Cangkir Pujasera,restaurant,,,,,,,0.9287518,104.4534796
+node,9774638683,Mie Lendir Pak Man,restaurant,,,,,,,0.9164408,104.5086893
+node,9774638684,OK Burger Tanjungpinang,restaurant,,,,,,,0.9154186,104.5197481
+node,9774638685,Pinang Burger,restaurant,,,,,,,0.9119266,104.4590059
+node,9774638686,Pecel Lele Mas Abi Kalipucang,restaurant,,,,,,,0.9183573,104.4466620
+node,9774638687,Burger JJ,restaurant,,,,,,,0.9259860,104.4517674
+node,9774638688,Pecel lele BAMBU KUNING,restaurant,,,,,,,0.9122838,104.4543614
+node,9774638689,DT Sop Dan Soto Ayam,restaurant,,,,,,,0.9258546,104.4498404
+node,9774638690,Ayam Bakar Mamamia,restaurant,,,,,,,0.9186523,104.4678085
+node,9774638691,Ayam Geprek Mbah,restaurant,,,,,,,0.9199796,104.5206862
+node,9774638692,Nasi Campur Bu Paino Restaurant,restaurant,,,,,,,0.9136738,104.4750110
+node,9774638693,Nasgor kaki lima,restaurant,,,,,,,0.9098177,104.4643723
+node,9806006927,Maxim Tanjungpinang,,,,,,yes,,0.9255961,104.4481097
+node,9806084079,Lotus Bintan Centre,,books,,,,,,0.9175792,104.5038570
+node,9806121525,RAV HOTEL,,,,hotel,,,,0.9170204,104.5050153
+node,9806199113,APOTEK BAHARI,,chemist,,,,,,0.9261662,104.4416909
+node,9806218609,GEDUNG DAERAH,,,,,,government,,0.9290323,104.4397898
+node,9806222906,Alltrue Hotel,,,,hotel,,,,0.9266950,104.4524982
+node,9806231944,RSUD,hospital,,,,hospital,,,0.9260158,104.4419451
+node,9806263099,,parking,,,,,,,0.9290534,104.4406016
+node,9806268627,Wisma Tepi Laut,,,,hotel,,,,0.9280363,104.4388898
+node,9806275663,GEDUNG GONGGONG,,,park,,,,,0.9274639,104.4381550
+node,9806354418,BCA,bank,,,,,,,0.9269022,104.4443410
+node,9806354440,Lumba Lumba Inn,,,,hotel,,,,0.9250784,104.4475890
+node,9808654112,Hotel Citra,,,,hotel,,,,0.9272093,104.4462112
+node,9808849677,OYO SEMPURNA JAYA,,,,hotel,,,,0.9283367,104.4413123
+node,9808850523,DINAS KESEHATAN LANTAMAL IV,,,,,laboratory,,,0.9284797,104.4407723
+node,9808866841,PASTORAN PAROKI,place_of_worship,,,,,,,0.9275967,104.4409247
+node,9808898069,Bintang Rezeki,,supermarket,,,,,,0.9227351,104.4533973
+node,9808924194,SPBU SUKABERENANG,fuel,,,,,,,0.9144739,104.4529965
+node,9810259043,KEDAI KOPI BATU 10,cafe,,,,,,,0.9203557,104.5104991
+node,9810262443,Apotik Garuda,,chemist,,,,,,0.9261203,104.4475928
+node,9819836880,BNI,atm,,,,,,,0.9242652,104.5044007
+node,9819867273,PATUNG NAGA,,,,artwork,,,,0.9190379,104.5054316
+node,9819869229,Calisto Food Court & Cafe,food_court,,,,,,,0.9229820,104.5057445
+node,9819875088,BCA,bank,,,,,,,0.9180650,104.5018709
+node,9819919982,Poltekkes,,,,,,educational_institution,,0.8999258,104.4643400
+node,9835974669,Lembah Anai Rumah Makan Padang,restaurant,,,,,,,0.9136954,104.4643332
+node,9835983316,Kaca Advertising,,,,,,advertising_agency,,0.9136815,104.4644970
+node,9835991325,Berkat Farma Apotek,pharmacy,,,,pharmacy,,,0.9137168,104.4647178
+node,9836008240,Brother,,,fitness_centre,,,,,0.9145505,104.4641545
+node,9836014600,GBI Tagba,place_of_worship,,,,,,,0.9145352,104.4639189
+node,9836024008,SYAHADATAIN,place_of_worship,,,,,,,0.8869417,104.4789176
+node,9836027171,Masjid Al-Istiqomah,place_of_worship,,,,,,,0.9135814,104.4638902
+node,9836040439,CK,,,,hotel,,,,0.9012641,104.4861046
+node,9836052620,,atm,,,,,,,0.8956557,104.4790943
+node,9836075185,,fuel,,,,,,,0.9055713,104.4880070
+node,9838549959,HKBP NOMENSEN,place_of_worship,,,,,,,0.9169788,104.4796739
+node,9838627864,Bintan Plaza,,,,hotel,,,,0.9195162,104.4671647
+node,9838639295,Taman Doa Maria Bunda Hati Kudus,,,park,,,,,0.9314040,104.4533039
+node,9838649529,Rimba,,,park,,,,,0.9306754,104.4546923
+node,9838649532,Rumah Donut,fast_food,,,,,,,0.9075927,104.4423132
+node,9849230603,,parking,,,,,,,0.9152356,104.5183443
+node,9850187826,NAM SUA TUA PEK KONG,place_of_worship,,,,,,,0.9300362,104.4504810
+node,9855490814,Masjid Al MUQODIMMAH,place_of_worship,,,,,,,0.9161128,104.4827440
+node,9855509459,WULING,,car,,,,,,0.9179382,104.4931006
+node,9883134895,TOYOTA,,car,,,,,,0.9271745,104.4959093
+node,9916902647,Puskesmas Pembantu Batu VII,clinic,,,,clinic,,,0.9130098,104.4893351
+node,9916902776,Kantor Lurah Melayu Kota Piring,,,,,,government,,0.9126743,104.4878196
+node,9946314090,Kantor Kelurahan Pinang Kencana,,,,,,government,,0.9533172,104.5166412
+node,9947153594,Pembakaran Mayat Batu 8,crematorium,,,,,,,0.9064106,104.4946273
+node,9947159342,Klenteng Batu 8,place_of_worship,,,,,,,0.9063094,104.4937621
+node,9954470193,Puskemas Pembantu Batu 5,clinic,,,,clinic,,,0.9186931,104.4687237
+node,9969815933,Kedai Kopi MM Ceria,cafe,,,,,,,0.9327024,104.5191785
+node,9974380383,GKPI Pos Kebaktian,place_of_worship,,,,,,,0.8901401,104.4823208
+node,10089518669,SMK N 5,school,,,,,,,0.9731496,104.4727553
+node,10185026283,Sari Mart 24 Jam Sukaberenang,,general,,,,,,0.9140257,104.4539038
+node,10185031066,MR.DIY,,doityourself,,,,,,0.9151568,104.4522168
+node,10277146473,Dinas Kebudayaan Provinsi Kepri,,,,,,government,,0.8710228,104.4498567
+node,10277184351,SATPOL PP KEPRI,,,,,,government,,0.8701576,104.4277973
+node,10596082454,KANTOR KELURAHAN TANJUNG UNGGAT,,,,,,government,,0.9223788,104.4661635
+node,10596120971,Wedang Jahe Bakar,restaurant,,,,,,,0.9173462,104.4689159
+node,10596196145,SD Negeri 004,school,,,,,,,0.9175224,104.4837734
+node,10637317818,Kamariah Mosque,place_of_worship,,,,,,,0.8925077,104.4737844
+node,10653484551,Laundry Box D.I Panjaitan Kita Hotel,,laundry,,,,,,0.9157361,104.4799965
+node,10654528369,Apotek YOPI,pharmacy,,,,pharmacy,,,0.9276226,104.5179379
+node,10654559712,Kapal Lancang Kuning,,,,artwork,,,,0.9277651,104.5181424
+node,10656656752,NOVANDA,,,,hotel,,,,0.9076102,104.4537962
+node,10688041382,MR BLITZ,restaurant,,,,,,,0.9068040,104.4591312
+node,10825691254,Bintang Rasa Cak Tarmo,restaurant,,,,,,,0.9165333,104.5046179
+node,10825697816,HKBP Bintan Center,place_of_worship,,,,,,,0.9259194,104.5056651
+node,10825709259,Bank Riau Kepri,bank,,,,,,,0.9165492,104.5049383
+node,10826302945,ISANA MART Potong Lembu,,convenience,,,,,,0.9264085,104.4488243
+node,10845952712,RRITanjungpinanfg,studio,,,,,,,0.9087633,104.4661734
+node,10845957976,POLRES Tanjungpinang,police,,,,,,,0.9089924,104.4718384
+node,10846034142,TOAN HWA,school,,,,,,,0.9099385,104.4589323
+node,10904353167,INDOMARET Batu 4,,supermarket,,,,,,0.9150060,104.4718583
+node,10917788282,Nur Al-Weini,place_of_worship,,,,,,,0.9151090,104.4890174
+node,10917975814,Bintan Mobil,,car_repair,,,,,,0.9067249,104.4894945
+node,11011531266,,atm,,,,,,,0.9163982,104.4520965
+node,11029447238,Surau Nur Rayyan,place_of_worship,,,,,,,0.9075132,104.4937055
+node,11056804441,Mushola Nurul Iman Kampung Talok,place_of_worship,,,,,,,0.9460864,104.4472282
+node,11056804450,Masjid Khadijah Zainal Nurul Haq,place_of_worship,,,,,,,0.9445741,104.4461630
+node,11056865174,Pos Pemadam Kebakaran Tanjungpinang Kota,fire_station,,,,,,,0.9537593,104.4429975
+node,11056865189,Rumah Pintar Kampung Bugis,library,,,,,,,0.9426831,104.4465171
+node,11056869864,Masjid Al-Mujahidin Kampung Bugis,place_of_worship,,,,,,,0.9401814,104.4468402
+node,11056869874,Masjid Besar Al-Huda Senggarang,place_of_worship,,,,,,,0.9457184,104.4396773
+node,11056875756,Gereja Katolik Santa Maria Goreti Senggarang,place_of_worship,,,,,,,0.9446821,104.4357214
+node,11056875758,Klenteng Pau Kong Keng,place_of_worship,,,,,,,0.9447122,104.4398651
+node,11140176305,Tapak Rusyadiah Club Dan Percetakan,,,,attraction,,,,0.9263502,104.4198374
+node,11140177605,Tapak Istana Kedaton,,,,attraction,,,,0.9259682,104.4194918
+node,11140194705,Kompleks Makam Raja Jakfar Yang Dipertuan Muda Riau VI,,,,attraction,,,,0.9266291,104.4186680
+node,11140196605,Istana Tengku Bilik,,,,attraction,,,,0.9267152,104.4183982
+node,11140210105,Balai Adat Melayu Pulau Penyengat,,,,museum,,,,0.9273128,104.4146953
+node,11140219905,Situs Istana Kantor,,,,attraction,,,,0.9280804,104.4190583
+node,11140224105,Gedung Mesiu,,,,attraction,,,,0.9300840,104.4194121
+node,11140226705,Benteng Bukit Kursi,,,,attraction,,,,0.9294148,104.4177073
+node,11140548205,Sungai Ular Temple,place_of_worship,,,,,,,0.9480237,104.4535056
+node,11231245550,Kantor Kesehatan Pelabuhan (KKP) Tanjungpinang,,,,,,yes,,0.9125829,104.4768333
+node,11461562562,Hotel Lesmina,,,,hotel,,,,0.9318191,104.4424122
+node,11578620436,Hoel Heri,,,,hotel,,,,0.9084715,104.4542890
+node,11626574517,Hotel Panorama,,,,hotel,,,,0.9222723,104.4399428
+node,11626602793,,grave_yard,,,,,,,0.9302656,104.4192562
+node,11626602794,,grave_yard,,,,,,,0.9297401,104.4190565
+node,11626602817,,toilets,,,,,,,0.9308234,104.4203587
+node,11626602828,,place_of_worship,,,,,,,0.9258034,104.4181280
+node,11626602838,,shelter,,,,,,,0.9266609,104.4198584
+node,11626602839,,shelter,,,,,,,0.9265302,104.4198506
+node,11626602846,,grave_yard,,,,,,,0.9261166,104.4222379
+node,11734517670,sok cantik,,beauty,,,,,,0.9140141,104.5052574
+node,11734518369,Homebase,,,,guest_house,,,,0.9165167,104.5053875
+node,11752438494,SMA N 7 Tanjungpinang,school,,,,,,,0.9388158,104.5053723
+node,11792736639,Bintang Sedap Pecel Lele,restaurant,,,,,,,0.9186368,104.4657564
+node,11803925740,Masjid Sal Sabila,place_of_worship,,,,,,,0.9148420,104.4903944
+node,11842946483,Surau Al Miraj,place_of_worship,,,,,,,0.9151082,104.4559328
+node,11883818505,Masjid Al Huda Kampung Sidojasa,place_of_worship,,,,,,,0.8972121,104.5066861
+node,11888652983,KANWIL HUKUM DAN HAM KEPRI,,,,,,government,,0.9509168,104.5061831
+node,11898889004,,toilets,,,,,,,0.9444487,104.4352830
+node,11898889005,,,,,artwork,,,,0.9447860,104.4350636
+node,11898889006,,,,,artwork,,,,0.9447739,104.4351471
+node,11898889007,,food_court,,,,,,,0.9438074,104.4355868
+node,11898889049,,toilets,,,,,,,0.9294088,104.4202849
+node,11898889061,,,,,information,,,,0.9293013,104.4207227
+node,11898889062,,,,,information,,,,0.9293288,104.4206772
+node,11898894876,Kompleks Vihara Senggarang,place_of_worship,,,,,,,0.9445280,104.4351380
+node,11971731815,Warung Bunda Raja,,supermarket,,,,,,0.9612864,104.5176967
+node,12008873576,"Dinas Pemberdayaan Masyarakat, Kependudukan, dan Pencatatan Sipil",,,,,,government,,0.8756220,104.4442612
+node,12023995480,Iyaboss Computer,,computer,,,,,,0.9169900,104.4697326
+node,12030248759,Masjid Al Hussein,place_of_worship,,,,,,,0.9223633,104.4976903
+node,12241093292,Xiaomi,,mobile_phone,,,,,,0.9180020,104.5024407
+node,12241103704,Bank Syariah Indonesia,bank,,,,,,,0.9180411,104.5023163
+node,12344930754,,,,,information,,,,0.9444771,104.4394109
+node,12390054935,PMI Kota Tanjung Pinang,social_facility,,,,,,,0.9244748,104.4419534
+node,12390054943,PMI Provinsi Kepulauan Riau,social_facility,,,,,,,0.9246140,104.4994550
+node,12757258328,GPI NUSANTARA DOMPAK,place_of_worship,,,,,,,0.8928797,104.4885405
+node,12813886435,Masjid Al Irsyad,place_of_worship,,,,,,,0.9250159,104.4402770
+node,12852359159,Gereja GSPDI Filadelfia Km.6 kijang lama,place_of_worship,,,,,,,0.9206357,104.4814350
+node,12852898348,Sahabat Service,,car_repair,,,,,,0.9141697,104.5301327
+node,12865872381,Kantor Lurah Kampung Bulang,,,,,,government,,0.9268319,104.4711773
+node,12865904019,Masjid Al Khaerat Kampung Bulang,place_of_worship,,,,,,,0.9287620,104.4728520
+node,12977112682,Tugu KB,,,,artwork,,,,0.9263350,104.4666460
+node,13152173002,Zazezo Homestay Syariah,,convenience,,,,,,0.9114105,104.4568977
+node,13152174201,Hotel Zazezo Homestay Syariah,,,,hotel,,,,0.9113732,104.4569024
+node,13371079501,Hotel Surya,,,,hotel,,,,0.9287670,104.4420333
+node,13382583924,SDIT Ar Refah Kp Bugis,school,,,,,,,0.9374594,104.4867813
+node,13430191575,Kopi Kenangan,cafe,,,,,,,0.9179966,104.5021114
+node,13430207624,Kopi Kenangan,cafe,,,,,,,0.8969484,104.4794404
+node,13825303601,"Burger Home Made, bt 8 atas garuda",,bakery,,,,,,0.8992480,104.5006132
+node,13825304101,,,bakery,,,,,,0.8992453,104.5005822
+node,13826105201,,restaurant,,,,,,,0.8965571,104.4805493
+node,13826105301,,restaurant,,,,,,,0.9204922,104.5121810
+node,13826105401,,restaurant,,,,,,,0.9205029,104.5121916
+node,14180451473,Bidan Ririk Puji Lestari,clinic,,,,clinic,,,0.9249080,104.5242778
+node,14237524112,Dinas Lingkungan Hidup,,,,,,yes,,0.8717716,104.4501409
+way,198550509,Vihara 500 Lohan,place_of_worship,,,,,,,0.9040517,104.5397780
+way,541357914,Masjid Raya Nur Ilahi,place_of_worship,,,,,,,0.8844429,104.4538464
+way,541357930,DPRD Provinsi Kepulauan Riau,,,,,,government,,0.8727042,104.4644451
+way,541367157,Kantor Gubernur Kepulauan Riau,,,,,,government,,0.8762342,104.4450796
+way,541367158,,parking,,,,,,,0.8750371,104.4445122
+way,545327180,Taman Aisyah Sulaiman,,,park,,,,,0.9155626,104.4440432
+way,545339390,Kejaksaan Tinggi Kepulauan Riau,,,,,,government,,0.9496813,104.5060496
+way,549363930,Alun Alun Tepi Laut,,,park,,,,,0.9265519,104.4383912
+way,758438530,Taman masjid Al-Hikmah,,,park,,,,,0.9280318,104.4427436
+way,758438531,,,,pitch,,,,,0.9249690,104.4432801
+way,758438532,,,,pitch,,,,,0.9252336,104.4432288
+way,758438534,Museum Sultan Sulaiman Badrul Alamsyah,,,,museum,,,,0.9295953,104.4440401
+way,758438535,KACA PURI,,,pitch,,,,,0.9287492,104.4428597
+way,758438538,TCC,,mall,,,,,,0.8937322,104.4788265
+way,758438540,Taman Masjid Dompak,,,park,,,,,0.8845551,104.4539726
+way,758442368,Lapangan Dewa Ruci,,,park,,,,,0.9174487,104.4450750
+way,773805553,lapangan aisyah sulaiman,,,park,,,,,0.9155626,104.4440432
+way,775659740,Taman Batu 10,,,park,,,,,0.9219439,104.5083576
+way,788155161,,parking,,,,,,,0.9231810,104.5005754
+way,788155163,RSUP Raja Ahmad Tabib,hospital,,,,hospital,,,0.9241525,104.5002232
+way,831646268,Taman Bundaran Monumen Kepri,,,park,,,,,0.8793323,104.4570843
+way,831648280,Taman Bintan Plaza,,,park,,,,,0.9189360,104.4665713
+way,831652083,Rimba Jaya,,,park,,,,,0.9293014,104.4525952
+way,831721999,Lapangan Sulaiman Abdullah,,,pitch,,,,,0.9154480,104.4440791
+way,855222322,Taman Jl. Jemaja,,,park,,,,,0.9016467,104.4675970
+way,855222546,Lapangan Volly Jemaja,,,park,,,,,0.9015635,104.4677916
+way,859779416,Taman Tugu Pensil,,,park,,,,,0.9201237,104.4392822
+way,872201317,Taman Monumen Jangkar,,,park,,,,,0.9106874,104.4390542
+way,938696820,,parking,,,,,,,0.9199642,104.5251382
+way,938696821,,parking,,,,,,,0.9231512,104.5283219
+way,967347249,Kantor Wilayah Dirjen Perbendaharaan,,,,,,government,,0.8761266,104.4572694
+way,967347250,Dinas Perumahan dan Kawasan Permukiman,,,,,,government,,0.8835616,104.4575897
+way,967347259,Pelabuhan Dompak,ferry_terminal,,,,,,,0.8858217,104.4493957
+way,967347263,Kepri Cyber System,,,,,,government,,0.8776424,104.4446352
+way,967347264,Surau Nurul 'Ulum,place_of_worship,,,,,,,0.8735899,104.4398054
+way,967347270,Kwartir Daerah Gerakan Pramuka,,,,,,educational_institution,,0.8670441,104.4652412
+way,967347271,Pusat Pendidikan dan Pelatihan Gerakan Pramuka,,,,,,educational_institution,,0.8668091,104.4658774
+way,967347272,Dinas Pendidikan,,,,,,government,,0.8673085,104.4670671
+way,967347276,,place_of_worship,,,,,,,0.8669475,104.4665369
+way,967347279,Balai Pengelola Perbatasan Provinsi,,,,,,government,,0.8682117,104.4695144
+way,967347280,Dinas Sosial,,,,,,government,,0.8681064,104.4690242
+way,967347281,Gedung Engku Putri,,,,,,government,,0.8713509,104.4500056
+way,967347282,Pusat Informasi Pengembangan Permukiman dan Bangunan Gedung,,,,,,government,,0.8802493,104.4538050
+way,993847704,,parking,,,,,,,0.9223613,104.5266304
+way,993847705,,parking,,,,,,,0.9207498,104.5253019
+way,1028930184,,parking,,,,,,,0.9236589,104.5012543
+way,1052086750,,,,track,,,,,0.8717571,104.4572918
+way,1052086751,,,,pitch,,,,,0.8717491,104.4572859
+way,1060108472,Hutan Lindung Sei Pulai,,,nature_reserve,,,,,0.9238618,104.5530663
+way,1063552945,KFC,fast_food,,,,,,,0.9172448,104.5011162
+way,1068078908,Gelora Sri Tri Buana,,,stadium,,,,,0.8717161,104.4571064
+way,1068127479,Pinang Lestari Swalayan,,supermarket,,,,,,0.9169936,104.5085190
+way,1068128159,Kedai Kopi Bahagia,cafe,,,,,,,0.9169956,104.5082058
+way,1068130932,,,,,hotel,,,,0.9260495,104.4485951
+way,1068140263,Hotel Laut Jaya,,,,hotel,,,,0.9341247,104.4443849
+way,1068153028,Pasar Baru II Pasar Ikan KUD,marketplace,,,,,,,0.9337310,104.4453230
+way,1068161229,Gunung Bintan Jaya,,,,hotel,,,,0.9302513,104.4401778
+way,1068162449,Taman Tepi Laut,,,park,,,,,0.9285891,104.4388459
+way,1068162829,Gedung Gonggong,,,park,,,,,0.9274255,104.4381438
+way,1068176135,Terminal Sei Carang,bus_station,,,,,,,0.9217800,104.5074066
+way,1068200722,GEDUNG DAERAH,,,,,,government,,0.9289088,104.4399466
+way,1068202679,OTO Shine,car_wash,,,,,,,0.9294221,104.4407353
+way,1068208178,BANK,bank,,,,,,,0.9269115,104.4443517
+way,1068224960,POLRESTA TANJUNGPINANG,police,,,,,,,0.9087515,104.4716322
+way,1068226639,,parking,,,,,,,0.8948953,104.4790539
+way,1068535601,DINAS KESEHATAN LANTAMAL IV,,,,,laboratory,,,0.9282643,104.4406118
+way,1068539612,RUMKITAL,hospital,,,,hospital,,,0.9261498,104.4403949
+way,1068546661,Wisma Bintan Harmoni,,,,hotel,,,,0.9224932,104.4530333
+way,1068704000,Comforta,,,,hotel,,,,0.9189183,104.5123108
+way,1068704355,PINANG KENCANA SWALAYAN,,supermarket,,,,,,0.9216650,104.5108576
+way,1069936232,Aston,,,,hotel,,,,0.9148459,104.5188920
+way,1069939576,SMK N 2,school,,,,,,,0.9040401,104.4611943
+way,1072273740,SUZUKI,,car,,,,,,0.9151409,104.4802412
+way,1072273843,Halim,,,,hotel,,,,0.9151139,104.4797171
+way,1072274773,KITA,,,,hotel,,,,0.9158009,104.4797258
+way,1074480497,GPIB Wonosari,place_of_worship,,,,,,,0.9149948,104.4848852
+way,1084959526,Kantor Kelurahan Tanjungpinang Barat,,,,,,yes,,0.9235298,104.4397565
+way,1088445491,Pasar Binsen,marketplace,yes,,,,,,0.9200544,104.5066010
+way,1090194871,Gedung Arsip Dan Perpustakaan Provinsi Kepulauan Riau,library,,,,,,,0.9069677,104.4566376
+way,1098184343,Hotel Sunrise City (ex Bali),,,resort,,,,,0.9041701,104.4719726
+way,1108308852,,,,pitch,,,,,0.9282047,104.4154334
+way,1108311919,SMPN 9 Pulau Penyengat,school,,,,,,,0.9267488,104.4232214
+way,1108311920,SDN 7 Pulau Penyengat,school,,,,,,,0.9257049,104.4222684
+way,1110267680,McDonald's,fast_food,,,,,,,0.9074131,104.4524878
+way,1123798060,Dinas Pemberdayaan Perempuan,,,,,,government,,0.8707275,104.4489297
+way,1123798159,Lembaga Adat Melayu Kepri,,,,,,government,,0.8704074,104.4496313
+way,1131548079,Anjung Cahaya,,,park,,,,,0.9250173,104.4375573
+way,1149091888,Masjid Ukhuwah Islamiyah,place_of_worship,,,,,,,0.9226795,104.4577172
+way,1157822837,Taman Migas Tun Telani,,,park,,,,,0.8799603,104.4561584
+way,1157823242,Monumen Bismillah,,,park,,,,,0.8796053,104.4526949
+way,1157823557,Taman Perbendaharaan Kepri,,,park,,,,,0.8756671,104.4571102
+way,1157823657,Taman Kanwil DJPB,,,park,,,,,0.8764851,104.4571804
+way,1157823728,Lapangan Tenis DJPB,,,pitch,,,,,0.8764612,104.4573489
+way,1157823757,Lapangan Voli DJPB,,,pitch,,,,,0.8755674,104.4573152
+way,1157825397,Taman Mall TCC,,,park,,,,,0.8944362,104.4794498
+way,1174922539,Sri BIntan Pura,ferry_terminal,,,,,,,0.9304118,104.4399221
+way,1185434329,Bintan 21,,convenience,,,,,,0.9160663,104.4522781
+way,1187767366,Vihara Giri Buddha (Klenteng BATU 8),crematorium,,,,,,,0.9066404,104.4933904
+way,1189559692,TKIT-SDIT-SMPIT TUNAS ILMU TANJUNGPINANG,school,,,,,,,0.8904138,104.5100235
+way,1190831496,Kantor Kecamatan Tanjungpinang Kota,,,,,,government,,0.9515041,104.4462597
+way,1190831497,Kantor Urusan Agama (KUA) Kecamatan Tanjungpinang Kota,,,,,,yes,,0.9521073,104.4462375
+way,1190831500,SMP Negeri 11 Tanjungpinang,school,,,,,,,0.9494825,104.4468643
+way,1190831501,SD Negeri 005 Tanjungpinang Kota,school,,,,,,,0.9436786,104.4469684
+way,1190831502,Kantor Kelurahan Kampung Bugis,,,,,,government,,0.9461895,104.4459505
+way,1190831503,SMA Neger 6 Tanjungpinang,school,,,,,,,0.9585292,104.4433830
+way,1190831506,Kantor Pengadilan Agama Tanjungpinang,,,,,,lawyer,,0.9572001,104.4486552
+way,1190839548,Kantor Kementerian Agama Kota Tanjungpinang,,,,,,government,,0.9567993,104.4480228
+way,1190839549,Kantor Kelurahan Senggarang,,,,,,government,,0.9537365,104.4431126
+way,1190839550,BNN (Badan Narkotika Nasional) Kota Tanjungpinang,,,,,,yes,,0.9535665,104.4428780
+way,1190839554,Taman Budaya Tanjungpinang,,,park,,,,,0.9560251,104.4439727
+way,1190839555,Kompleks Perkantoran 5 Lantai Tanjungpinang,,,,,,government,,0.9610529,104.4486059
+way,1190839557,Polsek Tanjungpinang Kota,police,,,,,,,0.9598620,104.4487714
+way,1190839559,Kantor Walikota Tanjungpinang,,,,,,government,,0.9654808,104.4414979
+way,1190839560,Kantor DPRD Kota Tanjungpinang,,,,,,government,,0.9659695,104.4402053
+way,1190839561,SPBU Senggarang,fuel,,,,,,,0.9587972,104.4518195
+way,1190839562,SD Negeri 004 Senggarang,school,,,,,,,0.9448678,104.4384869
+way,1190839563,SD Negeri 010 Senggarang,school,,,,,,,0.9443719,104.4387511
+way,1196194873,Trans Studion Park Tanjungpinang,,,park,,,,,0.9142755,104.5186702
+way,1205893940,Lapangan Pamedan,,,park,,,,,0.9080886,104.4635884
+way,1212251048,Perpustakaan Kota Tanjungpinang,library,,,,,,,0.9087745,104.4703974
+way,1212251049,Rumah Sakit Umum Daerah (RSUD) Tanjungpinang,hospital,,,,hospital,,,0.9258373,104.4423700
+way,1250758885,,,,pitch,,,,,0.9291345,104.4206234
+way,1250758887,,,,pitch,,,,,0.9255854,104.4186827
+way,1250758889,,,,pitch,,,,,0.9265651,104.4209955
+way,1254763815,Kristus Raja,place_of_worship,,,,,,,0.9132112,104.4713076
+way,1275568295,Masjid Al Muhajirin,place_of_worship,,,,,,,0.9270908,104.4491856
+way,1275606007,Puskesmas Sei Jang,clinic,,,,clinic,,,0.9000558,104.4671840
+way,1275663886,Bintan Beach Resort,,,,hotel,,,,0.9002542,104.4503512
+way,1275902186,Pondok Pesantren Ibnu Abbas,school,,,,,,,0.9130524,104.5027406
+way,1276295790,,,,,hotel,,,,0.9338522,104.4424496
+way,1280202721,Masjid Al Huda Kampung Sidojasa,place_of_worship,,,,,,,0.8972591,104.5066509
+way,1280203902,Tobong Bata BB,,,,,,,stonemason,0.8988059,104.5066770
+way,1280525909,SMP Negeri 7 Tanjungpinang Timur,school,,,,,,,0.9162414,104.5142685
+way,1280830370,Gedung Veteran,,,,,,government,,0.9085702,104.4564288
+way,1280830371,Rumah PAN,,,,,,political_party,,0.9085904,104.4558834
+way,1280831262,Kejaksaan Negeri Tanjungpinang,,,,,,government,,0.9074483,104.4580165
+way,1280831263,Lapangan Futsal TRI MAZMUR,,sports,,,,,,0.9070953,104.4583839
+way,1280831264,SDN 007 Bukit Bestari,school,,,,,,,0.9083521,104.4574965
+way,1280831694,ost Anambas,,,,hostel,,,,0.9078527,104.4547618
+way,1280833854,Mesjid Al Murshid,place_of_worship,,,,,,,0.9065468,104.4572548
+way,1280834707,Badan Pengelolaan Pajak dan Retribusi Kota Tanjungpinang,,,,,,government,,0.9064063,104.4576640
+way,1282199653,,,,park,,,,,0.9440496,104.4346848
+way,1282201314,Masjid Raya Sultan Riau,place_of_worship,,,,,,,0.9294940,104.4203351
+way,1283235807,,ferry_terminal,,,,,,,0.8394861,104.4995801
+way,1283236840,Pelabuhan Roro Dompak,ferry_terminal,,,,,,,0.8665983,104.4832545
+way,1298686565,PMI,hospital,,,,hospital,,,0.9246350,104.4994665
+way,1308957045,Toko,marketplace,,,,,,,0.8871034,104.4918354
+way,1308957069,,,seafood,,,,,,0.8882100,104.4904441
+way,1308957230,Rumah Makan,restaurant,,,,,company,,0.8817645,104.4934368
+way,1308957231,Rumah Makan,,kiosk,,,,company,,0.8816942,104.4932944
+way,1308957243,Bengkel mobil,,car_repair,,,,,,0.8832023,104.4909221
+way,1308957244,Toko,marketplace,,,,,,,0.8852177,104.4908100
+way,1308957245,Perusahaan,,,,,,company,,0.8829381,104.4898994
+way,1308957246,Toko,marketplace,,,,,,,0.8822556,104.4896310
+way,1308957247,Cafe,restaurant,,,,,,,0.8824506,104.4892962
+way,1308957254,Bengkel mobil,,car_repair,,,,,,0.8842812,104.4866279
+way,1308957255,Toko,marketplace,,,,,,,0.8846163,104.4864665
+way,1308957256,Toko,marketplace,,,,,,,0.8844105,104.4863942
+way,1308957257,Toko,marketplace,,,,,,,0.8845194,104.4863094
+way,1308957258,Toko,marketplace,,,,,,,0.8845989,104.4862516
+way,1308957259,Kantor,post_office,,,,,,,0.8846768,104.4861851
+way,1308957262,Bengkel mobil,,car_repair,,,,,,0.8848833,104.4859656
+way,1308957298,,,seafood,,,,,,0.8869097,104.4864880
+way,1308957304,Masjid,place_of_worship,,,,,,,0.8872473,104.4863923
+way,1308957330,Cafe,restaurant,,,,,,,0.8867170,104.4849031
+way,1308957343,Bengkel mobil,,car_repair,,,,,,0.8870190,104.4847400
+way,1308957345,Cafe,restaurant,,,,,,,0.8869527,104.4846299
+way,1308957361,Cafe,restaurant,,,,,,,0.8874760,104.4844619
+way,1308957362,Cafe,restaurant,,,,,,,0.8875564,104.4842755
+way,1308957363,Toko,,seafood,,,,,,0.8877192,104.4842217
+way,1308957409,Gereja,place_of_worship,,,,,,,0.8912628,104.4872391
+way,1308957454,Toko,,seafood,,,,,,0.8880052,104.4841046
+way,1308957456,Toko,,seafood,,,,,,0.8882939,104.4839473
+way,1308957461,Cafe,restaurant,,,,,,,0.8890957,104.4833775
+way,1308957462,warung,,seafood,,,,,,0.8891102,104.4835028
+way,1308957524,Gereja,place_of_worship,,,,,,,0.8901360,104.4823467
+way,1308957637,Masjid,place_of_worship,,,,,,,0.8868775,104.4789117
+way,1309160889,Masjid,place_of_worship,,,,,,,0.8870898,104.5137591
+way,1309161298,Masjid,place_of_worship,,,,,,,0.8821611,104.5041308
+way,1309165072,Pasar,marketplace,,,,,,,0.8988333,104.5096229
+way,1309165315,,place_of_worship,,,,,,,0.8900087,104.5008769
+way,1309165593,,,,sports_centre,,,,,0.8880112,104.5107844
+way,1309165601,Musholla,place_of_worship,,,,,,,0.8879019,104.5116537
+way,1309168548,Areca Water Park,,,water_park,,,,,0.9045686,104.5065929
+way,1309171367,,place_of_worship,,,,,,,0.9068189,104.5111672
+way,1309171504,Taman Rekreasi,,,water_park,,,,,0.9071383,104.5081571
+way,1309183743,Kandang,animal_boarding,,,,,,,0.9007776,104.5381967
+way,1309183744,Kandang,animal_boarding,,,,,,,0.9011477,104.5383579
+way,1309183745,Kandang,animal_boarding,,,,,,,0.9012893,104.5385702
+way,1309183746,Kandang,animal_boarding,,,,,,,0.9014922,104.5384754
+way,1309183747,Kandang,animal_boarding,,,,,,,0.9012387,104.5381066
+way,1309183748,Kandang,animal_boarding,,,,,,,0.9008793,104.5379296
+way,1309183749,Kandang,animal_boarding,,,,,,,0.9009759,104.5376292
+way,1309183750,Kandang,animal_boarding,,,,,,,0.9011449,104.5375863
+way,1309183751,Kandang,animal_boarding,,,,,,,0.9012682,104.5374146
+way,1309183752,Kandang,animal_boarding,,,,,,,0.9016115,104.5379913
+way,1309183753,Kandang,animal_boarding,,,,,,,0.9017053,104.5377881
+way,1309183839,Masjid,place_of_worship,,,,,,,0.9031969,104.5272594
+way,1309183889,Universitas,university,,,,,,,0.8990566,104.5266221
+way,1309185164,Perusahaan,,,,,,company,,0.8946852,104.4808814
+way,1309185165,SMK,school,,,,,,,0.8939132,104.4808189
+way,1309185166,Cucian Mobil,car_wash,,,,,,,0.8931928,104.4810973
+way,1309187602,Universitas,university,,,,,,,0.8958515,104.4807214
+way,1309187658,,place_of_worship,,,,,,,0.8976789,104.4775740
+way,1309190943,Perusahaan,,,,,,company,,0.9003190,104.4634485
+way,1309190953,Perpustakaan,library,,,,,,,0.9001663,104.4643673
+way,1309191012,,place_of_worship,,,,,,,0.8969813,104.4637439
+way,1309191333,SMP,school,,,,,,,0.8999186,104.4653605
+way,1309191334,Puskesmas,clinic,,,,,,,0.8999065,104.4673652
+way,1309191502,,place_of_worship,,,,,,,0.8968431,104.4668752
+way,1309191573,Pelabuhan,ferry_terminal,,,,,,,0.8961136,104.4693455
+way,1309191574,Pelabuhan,ferry_terminal,,,,,,,0.8965601,104.4693113
+way,1309191588,Warung Makan,,kiosk,,,,,,0.8973123,104.4697541
+way,1309191630,Warung Makan,,kiosk,,,,,,0.8982204,104.4699936
+way,1309191631,Warung Makan,,kiosk,,,,,,0.8982175,104.4703366
+way,1309191632,Warung Makan,,kiosk,,,,,,0.8983154,104.4701984
+way,1309191641,Pasar Ikan,marketplace,,,,,,,0.8990370,104.4704493
+way,1309191660,Warung Makan,,kiosk,,,,,,0.8985409,104.4704064
+way,1309191728,,place_of_worship,,,,,,,0.9015088,104.4711858
+way,1309191784,Pelabuhan,ferry_terminal,,,,,,,0.8985931,104.4726366
+way,1309191801,Hotel,,,,hotel,,,,0.9035507,104.4722376
+way,1309191892,Universitas,university,,,,,,,0.9049974,104.4765336
+way,1309191893,Pelabuhan,ferry_terminal,,,,,,,0.9030791,104.4768993
+way,1309191901,,place_of_worship,,,,,,,0.9047060,104.4774709
+way,1309191924,Warung Makan,,kiosk,,,,,,0.9020581,104.4784746
+way,1309191925,Warung Makan,,kiosk,,,,,,0.9027253,104.4786655
+way,1309196877,Warung Makan,,kiosk,,,,,,0.8678760,104.4858545
+way,1309196878,Warung Makan,,kiosk,,,,,,0.8677795,104.4856346
+way,1309196879,Warung Makan,,kiosk,,,,,,0.8676883,104.4853771
+way,1309196881,Universitas Maritim Raja Ali Haji,university,,,,,,,0.8696498,104.4760566
+way,1309196882,Warung Makan,,kiosk,,,,,,0.8722823,104.4838938
+way,1309196884,Warung Makan,,kiosk,,,,,,0.8714215,104.4847789
+way,1309196886,Warung Makan,,kiosk,,,,,,0.8701851,104.4838965
+way,1309196887,Warung Makan,,kiosk,,,,,,0.8700483,104.4836471
+way,1309196888,Warung Makan,,kiosk,,,,,,0.8697882,104.4833014
+way,1309197011,Masjid,place_of_worship,,,,,,,0.8648758,104.4811705
+way,1309197048,Perusahaan,,,,,,company,,0.8633731,104.4794443
+way,1309197052,Pelabuhan,ferry_terminal,,,,,,,0.8670785,104.4831697
+way,1310392135,Mushola,place_of_worship,,,,,,,0.8880077,104.4944713
+way,1310392267,Rumah Makan,restaurant,,,,,,,0.8755551,104.4930750
+way,1310392305,Masjid,place_of_worship,,,,,,,0.8761738,104.4918962
+way,1310392352,Perusahaan,,,,,,company,,0.8780807,104.4909974
+way,1310392394,Masjid,place_of_worship,,,,,,,0.8868649,104.4959185
+way,1311214068,Mushola,place_of_worship,,,,,,,0.9094731,104.5441679
+way,1311214089,Toko,,stationery,,,,,,0.9097973,104.5432912
+way,1311214135,Mushola,place_of_worship,,,,,,,0.8608309,104.5078319
+way,1311470346,Mushola,place_of_worship,,,,,,,0.9008242,104.5427399
+way,1311712564,Warung,,kiosk,,,,,,0.8724860,104.4839128
+way,1311712566,Masjid,place_of_worship,,,,,,,0.8719015,104.4842358
+way,1312188876,Rumah Makan,restaurant,,,,,company,,0.8816777,104.4935900
+way,1312188877,warung,,kiosk,,,,,,0.8817070,104.4931202
+way,1312188878,warung,,kiosk,,,,,,0.8818319,104.4930286
+way,1312188879,Toko,,stationery,,,,,,0.8810642,104.4949598
+way,1312188885,Perusahaan,,,,,,company,,0.8819528,104.4942244
+way,1312188954,Kandang,animal_boarding,,,,,,,0.8882488,104.4953803
+way,1312640699,,shelter,,,,,,,0.9293226,104.4204734
+way,1312640700,,shelter,,,,,,,0.9295414,104.4205663
+way,1321819803,Mr Blitz Batu 10,restaurant,,,,,,,0.9221831,104.5103479
+way,1321822320,,restaurant,,,,,,,0.9068635,104.4529449
+way,1334372541,Kuil Pohon Beringin,place_of_worship,,,,,,,0.9444945,104.4393824
+way,1382547012,Alun Alun Pinang Park,,,park,,,,,0.9155515,104.4817374
+way,1412170546,Lapangan Tugu KB,,,park,,,,,0.9261900,104.4665127
+way,1464109550,Pertamina,fuel,,,,,,,0.9200676,104.5115094
+way,1530304097,,place_of_worship,,,,,,,0.9501975,104.5132440

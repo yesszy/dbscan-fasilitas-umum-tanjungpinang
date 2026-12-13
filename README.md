@@ -54,9 +54,12 @@ Atribut `@lat` dan `@lon` digunakan sebagai fitur utama dalam pemodelan DBSCAN.
 | `hasil_lengkap_dbscan_kmeans.csv` | Hasil clustering DBSCAN dan K-Means |
 
 ## Hasil Utama
+
 - DBSCAN menghasilkan 13 cluster dan 154 data noise.
+- DBSCAN memperoleh Silhouette Score sebesar 0,4988.
+- DBSCAN memperoleh Davies-Bouldin Index sebesar 0,4765.
 - K-Means menggunakan 9 cluster.
-- Evaluasi dilakukan menggunakan Silhouette Score dan Davies-Bouldin Index sesuai penerapan masing-masing metode.
+- K-Means memperoleh Silhouette Score sebesar 0,5314 pada 661 data yang sama dengan evaluasi DBSCAN.
 
 ## Anggota Kelompok
 1. Farez Ibra Rinaldi Kaban

@@ -1,2 +1,50 @@
 # dbscan-fasilitas-umum-tanjungpinang
 Penerapan Algoritma DBSCAN untuk Mengidentifikasi Pola Persebaran dan Kepadatan Fasilitas Umum di Kota Tanjungpinang
+# DBSCAN Fasilitas Umum Kota Tanjungpinang
+
+## Deskripsi Proyek
+Proyek ini menerapkan algoritma **DBSCAN (Density-Based Spatial Clustering of Applications with Noise)** untuk mengidentifikasi pola persebaran dan kepadatan fasilitas umum di Kota Tanjungpinang berbasis data geospasial.
+
+DBSCAN merupakan metode utama yang digunakan dalam penelitian ini. Algoritma K-Means digunakan sebagai metode pembanding.
+
+## Tujuan
+- Mengidentifikasi pola persebaran fasilitas umum.
+- Mengelompokkan fasilitas berdasarkan kepadatan lokasi.
+- Mengidentifikasi lokasi yang termasuk kategori noise.
+- Membandingkan hasil DBSCAN dengan K-Means.
+
+## Dataset
+Dataset berisi 815 data fasilitas umum dan 12 kolom, termasuk informasi kategori fasilitas serta koordinat latitude dan longitude.
+
+Atribut yang digunakan dalam pemodelan:
+- `@lat`
+- `@lon`
+
+## Metode
+1. Exploratory Data Analysis (EDA)
+2. Pra-pemrosesan data
+3. Clustering menggunakan DBSCAN
+4. Perbandingan menggunakan K-Means
+5. Evaluasi hasil clustering
+
+## Isi Repository
+| File | Keterangan |
+|---|---|
+| `EDA_DBSCAN_Tanjungpinang.ipynb` | Notebook eksplorasi data dan pemodelan |
+| `dataset_tanjungpinang.csv` | Dataset fasilitas umum |
+| `hasil_lengkap_dbscan_kmeans.csv` | Hasil clustering DBSCAN dan K-Means |
+
+## Hasil Utama
+- DBSCAN menghasilkan 13 cluster dan 154 data noise.
+- K-Means menggunakan 9 cluster.
+- Evaluasi dilakukan menggunakan Silhouette Score dan Davies-Bouldin Index sesuai penerapan masing-masing metode.
+
+## Anggota Kelompok
+1. Farez Ibra Rinaldi Kaban
+2. Velano Esbi Parsaoran Gultom
+3. Muhammad Faiz Arrahman
+4. Grantly M.P.M Nainggolan
+
+## Institusi
+Universitas Maritim Raja Ali Haji (UMRAH)  
+Program Studi Teknik Informatika

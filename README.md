@@ -20,6 +20,25 @@ Atribut yang digunakan dalam pemodelan:
 - `@lat`
 - `@lon`
 
+### Data Dictionary
+
+| No. | Nama Kolom | Keterangan |
+|---|---|---|
+| 1 | `@type` | Jenis objek dari OpenStreetMap. |
+| 2 | `@id` | Identitas unik objek fasilitas. |
+| 3 | `name` | Nama fasilitas umum. |
+| 4 | `amenity` | Kategori fasilitas umum. |
+| 5 | `shop` | Kategori toko atau perdagangan. |
+| 6 | `leisure` | Kategori tempat rekreasi. |
+| 7 | `tourism` | Kategori fasilitas pariwisata. |
+| 8 | `healthcare` | Kategori fasilitas kesehatan. |
+| 9 | `office` | Kategori perkantoran. |
+| 10 | `craft` | Kategori usaha kerajinan. |
+| 11 | `@lat` | Koordinat garis lintang (latitude). |
+| 12 | `@lon` | Koordinat garis bujur (longitude). |
+
+Atribut `@lat` dan `@lon` digunakan sebagai fitur utama dalam pemodelan DBSCAN.
+
 ## Metode
 1. Exploratory Data Analysis (EDA)
 2. Pra-pemrosesan data

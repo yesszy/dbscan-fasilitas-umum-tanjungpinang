@@ -1,72 +1,112 @@
-# dbscan-fasilitas-umum-tanjungpinang
-Penerapan Algoritma DBSCAN untuk Mengidentifikasi Pola Persebaran dan Kepadatan Fasilitas Umum di Kota Tanjungpinang
-# DBSCAN Fasilitas Umum Kota Tanjungpinang
+# PJBL Machine Learning
+## Clustering Fasilitas Umum di Kota Tanjungpinang Menggunakan DBSCAN dan K-Means
 
-## Deskripsi Proyek
-Proyek ini menerapkan algoritma **DBSCAN (Density-Based Spatial Clustering of Applications with Noise)** untuk mengidentifikasi pola persebaran dan kepadatan fasilitas umum di Kota Tanjungpinang berbasis data geospasial.
+### 1. Deskripsi Proyek
+Proyek ini bertujuan untuk melakukan pengelompokan (clustering) fasilitas umum yang terdapat di Kota Tanjungpinang berdasarkan data dan lokasi geografis.
 
-DBSCAN merupakan metode utama yang digunakan dalam penelitian ini. Algoritma K-Means digunakan sebagai metode pembanding.
+Metode Machine Learning yang digunakan adalah:
+- **DBSCAN (Density-Based Spatial Clustering of Applications with Noise)**
+- **K-Means Clustering**
 
-## Tujuan
-- Mengidentifikasi pola persebaran fasilitas umum.
-- Mengelompokkan fasilitas berdasarkan kepadatan lokasi.
-- Mengidentifikasi lokasi yang termasuk kategori noise.
-- Membandingkan hasil DBSCAN dengan K-Means.
+Hasil kedua metode dibandingkan untuk mengetahui karakteristik dan kualitas pengelompokan data fasilitas umum.
 
-## Dataset
-Dataset berisi 815 data fasilitas umum dan 12 kolom, termasuk informasi kategori fasilitas serta koordinat latitude dan longitude.
+### 2. Tujuan Proyek
+1. Melakukan eksplorasi dan analisis data fasilitas umum di Kota Tanjungpinang.
+2. Melakukan preprocessing data sebelum proses clustering.
+3. Mengelompokkan fasilitas umum menggunakan metode DBSCAN dan K-Means.
+4. Memvisualisasikan hasil clustering dalam bentuk peta.
+5. Membandingkan hasil clustering berdasarkan evaluasi model.
 
-Atribut yang digunakan dalam pemodelan:
-- `@lat`
-- `@lon`
+### 3. Struktur File Proyek
 
-### Data Dictionary
-
-| No. | Nama Kolom | Keterangan |
-|---|---|---|
-| 1 | `@type` | Jenis objek dari OpenStreetMap. |
-| 2 | `@id` | Identitas unik objek fasilitas. |
-| 3 | `name` | Nama fasilitas umum. |
-| 4 | `amenity` | Kategori fasilitas umum. |
-| 5 | `shop` | Kategori toko atau perdagangan. |
-| 6 | `leisure` | Kategori tempat rekreasi. |
-| 7 | `tourism` | Kategori fasilitas pariwisata. |
-| 8 | `healthcare` | Kategori fasilitas kesehatan. |
-| 9 | `office` | Kategori perkantoran. |
-| 10 | `craft` | Kategori usaha kerajinan. |
-| 11 | `@lat` | Koordinat garis lintang (latitude). |
-| 12 | `@lon` | Koordinat garis bujur (longitude). |
-
-Atribut `@lat` dan `@lon` digunakan sebagai fitur utama dalam pemodelan DBSCAN.
-
-## Metode
-1. Exploratory Data Analysis (EDA)
-2. Pra-pemrosesan data
-3. Clustering menggunakan DBSCAN
-4. Perbandingan menggunakan K-Means
-5. Evaluasi hasil clustering
-
-## Isi Repository
-| File | Keterangan |
+| Nama File | Keterangan |
 |---|---|
-| `EDA_DBSCAN_Tanjungpinang.ipynb` | Notebook eksplorasi data dan pemodelan |
-| `dataset_tanjungpinang.csv` | Dataset fasilitas umum |
-| `hasil_lengkap_dbscan_kmeans.csv` | Hasil clustering DBSCAN dan K-Means |
+| `EDA_DBSCAN_Tanjungpinang.ipynb` | Notebook analisis dan proses clustering |
+| `LAPORAN PROYEK ML Kelompok 9.pdf` | Laporan akhir proyek |
+| `dataset_tanjungpinang.csv` | Dataset fasilitas umum awal |
+| `dataset_tanjungpinang_preprocessing.csv` | Dataset setelah preprocessing |
+| `data_spasial_dbscan.csv` | Data koordinat untuk analisis spasial |
+| `hasil_lengkap_dbscan_kmeans.csv` | Hasil pengelompokan kedua metode |
+| `perbandingan_dbscan_kmeans.csv` | Data perbandingan hasil clustering |
+| `requirements.txt` | Daftar library Python yang dibutuhkan |
+| `README.md` | Dokumentasi proyek |
 
-## Hasil Utama
+### 4. Teknologi dan Library
+Proyek ini menggunakan:
+- Python
+- Google Colab / Jupyter Notebook
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Folium
+- GeoPandas
+- Shapely
 
-- DBSCAN menghasilkan 13 cluster dan 154 data noise.
-- DBSCAN memperoleh Silhouette Score sebesar 0,4988.
-- DBSCAN memperoleh Davies-Bouldin Index sebesar 0,4765.
-- K-Means menggunakan 9 cluster.
-- K-Means memperoleh Silhouette Score sebesar 0,5314 pada 661 data yang sama dengan evaluasi DBSCAN.
+### 5. Cara Menjalankan Proyek
 
-## Anggota Kelompok
-1. Farez Ibra Rinaldi Kaban
-2. Velano Esbi Parsaoran Gultom
-3. Muhammad Faiz Arrahman
-4. Grantly M.P.M Nainggolan
+#### A. Persiapan
+1. Pastikan sudah memiliki akun Google.
+2. Buka Google Colab melalui https://colab.research.google.com/
+3. Unduh atau buka file `EDA_DBSCAN_Tanjungpinang.ipynb` dari repository GitHub.
+4. Siapkan seluruh file dataset CSV yang tersedia di repository.
 
-## Institusi
-Universitas Maritim Raja Ali Haji (UMRAH)  
-Program Studi Teknik Informatika
+#### B. Menyiapkan Google Drive
+1. Upload seluruh file CSV ke Google Drive.
+2. Buat folder bernama `PJBL_ML_Tanjungpinang`.
+3. Masukkan seluruh dataset ke dalam folder tersebut.
+4. Buka notebook di Google Colab.
+
+#### C. Menghubungkan Google Drive
+Jalankan kode berikut pada sel pertama notebook:
+
+```python
+from google.colab import drive
+drive.mount('/content/drive')
+```
+
+Ikuti proses autentikasi akun Google sampai muncul pesan bahwa Google Drive berhasil terhubung.
+
+#### D. Menginstal Library
+Jika library yang dibutuhkan belum tersedia, jalankan:
+
+```python
+!pip install pandas numpy matplotlib seaborn scikit-learn folium geopandas shapely
+```
+
+#### E. Menjalankan Notebook
+1. Pastikan lokasi file dataset pada kode notebook sudah sesuai dengan lokasi folder Google Drive.
+2. Periksa kembali nama file CSV yang digunakan.
+3. Jalankan seluruh sel notebook secara berurutan dari bagian awal hingga akhir.
+4. Amati hasil Exploratory Data Analysis (EDA).
+5. Amati hasil preprocessing data.
+6. Jalankan proses clustering menggunakan DBSCAN dan K-Means.
+7. Perhatikan hasil evaluasi dan visualisasi clustering.
+
+**Catatan:** Jika notebook dijalankan di luar Google Colab, bagian kode untuk menghubungkan Google Drive perlu disesuaikan dengan lokasi penyimpanan dataset.
+
+### 6. Metode yang Digunakan
+
+**DBSCAN**
+
+Metode clustering berbasis kepadatan yang dapat mengidentifikasi kelompok data serta mendeteksi data pencilan (noise).
+
+**K-Means**
+
+Metode clustering yang mengelompokkan data berdasarkan kedekatan terhadap pusat cluster (centroid).
+
+### 7. Evaluasi dan Perbandingan
+Hasil clustering kedua metode dianalisis menggunakan metrik evaluasi yang digunakan dalam notebook, termasuk Silhouette Score apabila memenuhi syarat perhitungannya.
+
+### 8. Hasil Proyek
+Hasil akhir proyek berupa:
+- Hasil clustering menggunakan DBSCAN.
+- Hasil clustering menggunakan K-Means.
+- Perbandingan hasil kedua metode.
+- Visualisasi persebaran fasilitas umum pada peta.
+
+### 9. Tim Proyek
+**Kelompok 9 – Kelas C**
+
+Proyek ini disusun untuk memenuhi tugas Project Based Learning (PJBL) mata kuliah Machine Learning.
